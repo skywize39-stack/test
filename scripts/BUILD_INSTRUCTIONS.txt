@@ -1,0 +1,20 @@
+========================================
+Инструкция по компиляции через MSVC
+========================================
+
+После открытия Developer Command Prompt выполните:
+
+1. Перейдите в папку проекта:
+   cd "C:\Users\Admin\Downloads\D3D9-Cheat-Base-master"
+
+2. Запустите компиляцию:
+   msbuild DX9-Cheat-Base.sln /p:Configuration=Release /p:Platform=x86 /t:Build /m /v:minimal
+
+Или используйте полный путь к MSBuild:
+   "C:\Program Files (x86)\Microsoft Visual Studio\18\BuildTools\MSBuild\Current\Bin\MSBuild.exe" DX9-Cheat-Base.sln /p:Configuration=Release /p:Platform=x86 /t:Build /m /v:minimal
+
+3. После успешной компиляции DLL будет в папке:
+   Release\DX9-Cheat-Base.dll
+
+========================================
+
